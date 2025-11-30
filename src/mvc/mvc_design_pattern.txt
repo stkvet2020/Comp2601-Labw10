@@ -1,0 +1,14 @@
+The Model-View-Controller (MVC) is a widely used architectural pattern that separates an application
+ into three interconnected components to untangle the internal representations of information from the ways
+  that information is presented to or accepted from the user.
+The **Model** is responsible for managing the application's data and business logic.
+The **View** is in charge of the presentation layer and user interface.
+ Finally, the **Controller** acts as the intermediary, receiving user input, interacting with the model, and updating the view.
+
+**Advantages of MVC:**
+
+*   **Separation of Concerns:** By isolating the model, view, and controller, the pattern makes the codebase cleaner, more organized, and easier to understand.
+*   **Parallel Development:** Different developers can work on the model, view, and controller simultaneously without interfering with each other.
+*   **Code Reusability:** Components, especially the model, can be reused with different views. For example, the same data model can serve both a desktop application and a web interface.
+*   **Easier Maintenance and Modification:** Changes to one component have a minimal impact on the others. For instance, the user interface (View) can be updated or completely redesigned without altering the underlying business logic (Model).
+*   **Improved Testability:** The separation allows for individual components to be tested independently. The business logic in the model can be unit-tested without needing to interact with the user interface.

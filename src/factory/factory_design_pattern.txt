@@ -1,0 +1,7 @@
+The factory pattern defines an interface for creating an object, but lets subclasses decide which
+class to instantiate, hiding the creation logic from the client. The client is the entry point
+to the program.
+*******Benefits of the Factory Pattern******
+   Loose Coupling: The client is decoupled from the concrete implementation classes, only interacting with the Animal interface and the AnimalFactory.
+   Encapsulation of Creation Logic: The logic to decide which class to instantiate is concentrated in one place (the factory), making it easier to manage and modify.
+   Scalability: Adding a new animal type (e.g., Bird) only requires creating the new class and updating the factory, without changing existing client code that uses the factory.
